@@ -3,11 +3,11 @@ import pandas as pd
 import plotly.express as px
 
 # ================================
-# CONFIGURAÇÃO DO TEMA – CORES VTEX
+# CONFIGURAÇÃO DO TEMA – CORES
 # ================================
-VTEX_PINK = "#FF0080"
-VTEX_BLACK = "#000000"
-VTEX_GRAY = "#F5F5F5"
+COLOR_PINK = "#FF0080"
+COLOR_BLACK = "#000000"
+COLOR_GRAY = "#F5F5F5"
 
 st.set_page_config(
     page_title="Auditoria Contínua – Dashboard",
@@ -20,15 +20,15 @@ st.set_page_config(
 st.markdown(f"""
     <style>
         .main {{
-            background-color: {VTEX_GRAY};
+            background-color: {COLOR_GRAY};
         }}
         .title {{
-            color: {VTEX_PINK};
+            color: {COLOR_PINK};
             font-weight: 700;
             font-size: 40px;
         }}
         .subtitle {{
-            color: {VTEX_BLACK};
+            color: {COLOR_BLACK};
             font-weight: 600;
             font-size: 22px;
         }}
@@ -36,7 +36,7 @@ st.markdown(f"""
             padding: 18px;
             background: white;
             border-radius: 12px;
-            border-left: 8px solid {VTEX_PINK};
+            border-left: 8px solid {COLOR_PINK};
             box-shadow: 2px 2px 10px rgba(0,0,0,0.06);
         }}
     </style>
@@ -155,7 +155,7 @@ with tab_overview:
             markers=True,
             title="Tendência de Achados (Semanal)",
         )
-        fig_trend.update_traces(line_color=VTEX_PINK)
+        fig_trend.update_traces(line_color=COLOR_PINK)
         st.plotly_chart(fig_trend, width="stretch")
 
     # Alertas críticos por semana
@@ -322,6 +322,6 @@ with tab_controles:
 # ================================
 st.write("---")
 st.markdown(
-    f"<p style='text-align:center; color:{VTEX_BLACK};'>Dashboard de Auditoria Contínua • VTEX Inspired • Streamlit</p>",
+    f"<p style='text-align:center; color:{COLOR_BLACK};'>Dashboard de Auditoria Contínua • VTEX Inspired • Streamlit</p>",
     unsafe_allow_html=True
 )
